@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Admin Dashboard</h2>
+<p>Hello {{ user }}, you have admin access.</p>
+<a href="{{ url_for('admin.admin_books') }}">View All Books</a><br>
+<a href="{{ url_for('admin.add_book') }}">Add New Book</a>
+{% endblock %}

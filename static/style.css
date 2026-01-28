@@ -1,0 +1,69 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation bar */
+nav {
+    background: #007bff;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    /* spacing between links */
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Flash messages */
+.flash {
+    margin: 20px auto;
+    max-width: 600px;
+    padding: 10px;
+    background: #ffeeba;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+    list-style: none;
+}
+
+/* Form container */
+.card {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+}
+
+/* Inputs and buttons */
+input,
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}

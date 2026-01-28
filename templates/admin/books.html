@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>All Books</h2>
+<ul>
+    {% for book in books %}
+    <li>{{ book['title'] }} by {{ book['author'] }}
+        {% if book['available'] == 1 %}(Available){% else %}(Issued){% endif %}
+    </li>
+    {% endfor %}
+</ul>
+<a href="{{ url_for('admin.add_book') }}">Add Book</a>
+{% endblock %}
